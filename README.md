@@ -9,9 +9,9 @@ Cara menjalankan project ini :
 
 
 ![01 Halaman Home](https://github.com/liarahma10/arsip-surat/blob/main/img/screenshots/dashboard.jpeg)
-![02 Halaman Admin: Surat Keluar](https://github.com/RifkiCS29/arsipsurat/blob/master/img/screenshots/admin%20surat%20keluar.png)
-![03 Halaman Admin: Surat Masuk](https://github.com/RifkiCS29/arsipsurat/blob/master/img/screenshots/admin%20surat%20masuk.png)
-![04 Halaman Admin: Tambah Bagian](https://github.com/RifkiCS29/arsipsurat/blob/master/img/screenshots/admin%20tambah%20bagian.png)
-![05 Halaman Bagian: Ambil Nomor Surat](https://github.com/RifkiCS29/arsipsurat/blob/master/img/screenshots/bagian%20ambil%20nomor%20surat.png)
-![06 Halaman Bagian: Surat Kelua](https://github.com/RifkiCS29/arsipsurat/blob/master/img/screenshots/bagian%20surat%20keluar.png)
-![07 Halaman Bagian: Surat Masuk](https://github.com/RifkiCS29/arsipsurat/blob/master/img/screenshots/bagian%20surat%20masuk.png)
+![02 Halaman Admin: Surat Keluar](https://github.com/liarahma10/arsip-surat/blob/main/img/screenshots/bagian%20surat%20keluar.jpeg)
+![03 Halaman Admin: Surat Masuk](https://github.com/liarahma10/arsip-surat/blob/main/img/screenshots/bagian%20surat%20masuk.jpeg)
+![04 Halaman Admin: Tambah Bagian](https://github.com/liarahma10/arsip-surat/blob/main/img/screenshots/admin%20tambah%20bagian.jpeg)
+![05 Halaman Bagian: Ambil Nomor Surat](https://github.com/liarahma10/arsip-surat/blob/main/img/screenshots/bagian%20ambil%20nomor%20surat.jpeg)
+![06 Halaman Bagian: Surat Keluar](https://github.com/liarahma10/arsip-surat/blob/main/img/screenshots/admin%20surat%20keluar.jpeg)
+![07 Halaman Bagian: Surat Masuk](https://github.com/liarahma10/arsip-surat/blob/main/img/screenshots/admin%20surat%20masuk.jpeg)
