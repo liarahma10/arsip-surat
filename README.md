@@ -8,7 +8,7 @@ Cara menjalankan project ini :
 4. Pastikan XAMPP anda sudah running
 
 
-![01 Halaman Home](https://github.com/RifkiCS29/arsipsurat/blob/master/img/screenshots/Dashoboard.png)
+![01 Halaman Home](https://github.com/liarahma10/arsip-surat/blob/main/img/balaikota.jpg)
 ![02 Halaman Admin: Surat Keluar](https://github.com/RifkiCS29/arsipsurat/blob/master/img/screenshots/admin%20surat%20keluar.png)
 ![03 Halaman Admin: Surat Masuk](https://github.com/RifkiCS29/arsipsurat/blob/master/img/screenshots/admin%20surat%20masuk.png)
 ![04 Halaman Admin: Tambah Bagian](https://github.com/RifkiCS29/arsipsurat/blob/master/img/screenshots/admin%20tambah%20bagian.png)
